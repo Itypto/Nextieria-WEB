@@ -1,5 +1,8 @@
+## NOTE THIS IS A OUTDATED VERSION
+
 Nextieria-WEB
-Source code for the offical Nextieria website : https://nextieria.ddns.net
+Source code for the offical Nextieria website : https://api.nextieria.dev
+
 
 Filmer = Movies in swedish
 Tutorial
