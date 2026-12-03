@@ -1,7 +1,7 @@
 ## NOTE THIS IS A OUTDATED VERSION
 
 Nextieria-WEB
-Source code for the offical Nextieria website : https://api.nextieria.dev
+Source code for the offical Nextieria website : https://nextieria.dev
 
 
 Filmer = Movies in swedish
